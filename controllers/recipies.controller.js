@@ -37,7 +37,7 @@ async function getOneRecipe(req,res){
         }
         const reviews = await Review.find({recipe: req.params.recipeId}).populate('owner')
 
-        res.status(200).json({recpie: oneRecipe, Reviews: reviews})
+        res.status(200).json({recipe: oneRecipe, reviews: reviews})
     }catch(err){
 
         console.log(err)
