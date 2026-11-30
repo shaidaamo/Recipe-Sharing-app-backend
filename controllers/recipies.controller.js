@@ -54,7 +54,7 @@ async function updateOneRecipe(req,res){
         if(!foundRecipe.author.equals(req.user._id)){
             return res.status(403).json({message:'You are not Able to change this Recipe'})
         }
-        const { title, description, ingredients,steps,cookTime,category,image} = req.body
+        const { title, description, ingredients,steps,cookTime,category} = req.body
         const updatedRecipe = await Recipe.findByIdAndUpdate(req.params.recipeId,{
             title,
             description,
@@ -62,7 +62,7 @@ async function updateOneRecipe(req,res){
             steps,
             cookTime,
             category,
-            image
+            image:req.file?.filename
         }, {returnDocument: 'after', runValidators:true})
         res.status(200).json(updatedRecipe)
     }catch(err){
