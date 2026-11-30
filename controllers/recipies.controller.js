@@ -1,10 +1,10 @@
 const Review = require('../models/Review')
 const Recipe = require('../models/Recipe')
-
+const upload = require('../middleware/upload')
 
 async function createRecipe(req,res){
     try{
-        const { title, description, ingredients,steps,cookTime,category,image} = req.body
+        const { title, description, ingredients,steps,cookTime,category} = req.body
         const newRecipe = await Recipe.create({
             title,
             description,
@@ -12,7 +12,7 @@ async function createRecipe(req,res){
             steps,
             cookTime,
             category,
-            image,
+            image: req.file?.filename,
             author: req.user._id
         })
         res.status(201).json(newRecipe)
