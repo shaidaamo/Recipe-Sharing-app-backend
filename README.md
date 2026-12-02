@@ -6,9 +6,9 @@ This repository contains the Node.js, Express and MongoDB backend for **RecipeHu
 
 ## Related Links
 
-- **Backend API:** Deployed Backend URL
-- **Frontend Application:** Deployed Frontend URL
-- **Frontend Repository:** https://github.com/shaidaamo/Recipe-Sharing-app-frontend
+- **Backend API:** [Deployed Backend URL](https://recipe-sharing-app-backend-a5lk.onrender.com/)
+- **Frontend Application:** [Deployed Frontend URL](https://recipe-sharing-app-frontend.netlify.app/)
+- **Frontend Repository:** [Frontend Repository](https://github.com/shaidaamo/Recipe-Sharing-app-frontend)
 
 ## Technologies Used
 
@@ -228,8 +228,8 @@ Tests should use a dedicated test database or an in-memory database.
 
 | Name         | GitHub           | Responsibilities       |
 | ------------ | ---------------- | ---------------------- |
-| Shaima Ahmed | https://github.com/Shaima-AA |          |
-| Shaidaa S.Ali | https://github.com/shaidaamo |             |
+| Shaima Ahmed | https://github.com/Shaima-AA | CSS, Create, All Recipes, Recipe Details Pages, Routes, Review Model  |
+| Shaidaa S.Ali | https://github.com/shaidaamo | Services File, Controllers, Recipe Model, Edit page,Homepage,My-recipes page |
 
 
 ## Credits
